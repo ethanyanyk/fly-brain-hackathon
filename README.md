@@ -1,10 +1,14 @@
 # What a fly is meant to do
 
-A fruit fly is lowkey stupid. It can't analyze anything complex, but it's really good at being a fly.
+As we all know, a fruit fly is lowkey stupid. It can't analyze anything remotely complex, but what it's really good at is being a fly.
 
-When it chases something, it's tiny and moving fast, so its view is blurry and constantly shaking. A simple hard-coded rule can chase a target too, but nobody designed that rule for a view this bad. The fly's wiring went through the toughest training there is: evolution.
+When it chases something, it's tiny and moving fast, so its view is blurry and constantly shaking. A simple hard-coded rule can chase a target too, but nobody designed that rule for a view this bad. The fly's wiring was trained by evolution.
 
-So we took that wiring, straight from the [FlyWire](https://flywire.ai) connectome, and used it for what a fly is meant to do: **track**. It crushes a scrambled copy of itself, and when the view breaks down it outlasts the hand-coded rule.
+So we took that wiring straight from the [FlyWire](https://flywire.ai) connectome and used it for what a fly is meant to do: track. It crushes a scrambled copy of itself, and when the view breaks down it outlasts the hand-coded rule.
+
+[![Demo video](https://img.youtube.com/vi/GZo0Xt3iHlM/maxresdefault.jpg)](https://youtu.be/GZo0Xt3iHlM)
+
+The [demo video](https://youtu.be/GZo0Xt3iHlM) is the fly's-eye chase: a normal view, a 30° shake stress test, 60% dropped frames, then scrambled wiring.
 
 **The one-line version:** we run the fly's real pursuit circuit as a controller. Every connection comes from the connectome. We fit one number, the output gain. The neuron dynamics are a simple guess.
 
