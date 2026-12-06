@@ -1,0 +1,9 @@
+model,description,params,lr,seeds,acc_mean,acc_std,acc_min,acc_max,acc_ON,acc_OFF
+patch_nointer,"Fly patch, between-column wiring cut",1005,0.01,5,0.1243,0.0007,0.1233,0.1249,0.1254,0.1231
+column_alone,Single column,294,0.03,5,0.1252,0.0039,0.1202,0.1293,0.1272,0.1233
+patch_conn,"Fly patch, connectome init",1138,0.03,5,0.6592,0.0163,0.6324,0.6754,0.6554,0.6629
+patch,"Fly patch, random init",1138,0.03,5,0.6634,0.0048,0.657,0.6704,0.6573,0.6694
+dense_matched,"Dense RNN, param-matched",1144,0.01,5,0.7368,0.0067,0.7291,0.7442,,
+random_degree,Degree-preserving shuffle,1138,0.01,5,0.7399,0.008,0.728,0.7465,0.7396,0.7403
+random_degree_local,"Shuffle, same between-column count",1138,0.03,5,0.741,0.0039,0.7357,0.7447,0.7363,0.7457
+random_sparse,Random wiring,1138,0.03,5,0.7453,0.0045,0.7403,0.75,0.7446,0.746
