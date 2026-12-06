@@ -1,0 +1,33 @@
+train.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:214.)
+  self.register_buffer("post", torch.as_tensor(post, dtype=torch.long))
+neurons {'fvu': 0.0, 'l0': 31.839, 'splice_acc': 0.782, 'selectivity': 0.165, 'split': 0.0, 'ablation_r': 0.349, 'lesion_r': 0.031, 'lesion_rank': 0.291}
+k=4 topk      s0 {'fvu': 0.052, 'l0': 4.0, 'splice_acc': 0.117, 'selectivity': 0.355, 'split': 0.211, 'ablation_r': 0.336, 'lesion_r': 0.076, 'lesion_rank': 0.293}
+k=4 l1        s0 {'fvu': 0.03, 'l0': 10.728, 'splice_acc': 0.103, 'selectivity': 0.339, 'split': 0.187, 'ablation_r': 0.323, 'lesion_r': 0.042, 'lesion_rank': 0.333}
+k=4 conn      s0 {'fvu': 0.206, 'l0': 4.0, 'splice_acc': 0.124, 'selectivity': 0.219, 'split': 0.092, 'ablation_r': 0.441, 'lesion_r': 0.026, 'lesion_rank': 0.459}
+k=4 rewired   s0 {'fvu': 0.231, 'l0': 4.0, 'splice_acc': 0.11, 'selectivity': 0.279, 'split': 0.173, 'ablation_r': 0.215, 'lesion_r': 0.075, 'lesion_rank': 0.389}
+k=4 randmask  s0 {'fvu': 0.217, 'l0': 4.0, 'splice_acc': 0.103, 'selectivity': 0.274, 'split': 0.155, 'ablation_r': 0.308, 'lesion_r': 0.044, 'lesion_rank': 0.206}
+k=4 topk      s1 {'fvu': 0.05, 'l0': 4.0, 'splice_acc': 0.124, 'selectivity': 0.382, 'split': 0.241, 'ablation_r': 0.477, 'lesion_r': 0.074, 'lesion_rank': 0.262}
+k=4 l1        s1 {'fvu': 0.03, 'l0': 10.959, 'splice_acc': 0.103, 'selectivity': 0.347, 'split': 0.197, 'ablation_r': 0.374, 'lesion_r': 0.103, 'lesion_rank': 0.33}
+k=4 conn      s1 {'fvu': 0.193, 'l0': 4.0, 'splice_acc': 0.175, 'selectivity': 0.255, 'split': 0.142, 'ablation_r': 0.404, 'lesion_r': 0.035, 'lesion_rank': 0.359}
+k=4 rewired   s1 {'fvu': 0.226, 'l0': 4.0, 'splice_acc': 0.089, 'selectivity': 0.193, 'split': 0.07, 'ablation_r': 0.354, 'lesion_r': 0.03, 'lesion_rank': 0.479}
+k=4 randmask  s1 {'fvu': 0.207, 'l0': 4.0, 'splice_acc': 0.1, 'selectivity': 0.294, 'split': 0.156, 'ablation_r': 0.407, 'lesion_r': 0.099, 'lesion_rank': 0.403}
+k=4 topk      s2 {'fvu': 0.05, 'l0': 4.0, 'splice_acc': 0.148, 'selectivity': 0.407, 'split': 0.266, 'ablation_r': 0.435, 'lesion_r': 0.11, 'lesion_rank': 0.253}
+k=4 l1        s2 {'fvu': 0.031, 'l0': 10.905, 'splice_acc': 0.103, 'selectivity': 0.35, 'split': 0.197, 'ablation_r': 0.281, 'lesion_r': 0.047, 'lesion_rank': 0.291}
+k=4 conn      s2 {'fvu': 0.17, 'l0': 4.0, 'splice_acc': 0.078, 'selectivity': 0.242, 'split': 0.137, 'ablation_r': 0.353, 'lesion_r': 0.061, 'lesion_rank': 0.392}
+k=4 rewired   s2 {'fvu': 0.225, 'l0': 4.0, 'splice_acc': 0.098, 'selectivity': 0.256, 'split': 0.153, 'ablation_r': 0.353, 'lesion_r': 0.025, 'lesion_rank': 0.44}
+k=4 randmask  s2 {'fvu': 0.203, 'l0': 4.0, 'splice_acc': 0.103, 'selectivity': 0.266, 'split': 0.135, 'ablation_r': 0.463, 'lesion_r': 0.024, 'lesion_rank': 0.361}
+k=8 topk      s0 {'fvu': 0.018, 'l0': 8.0, 'splice_acc': 0.25, 'selectivity': 0.338, 'split': 0.199, 'ablation_r': 0.392, 'lesion_r': 0.05, 'lesion_rank': 0.351}
+k=8 l1        s0 {'fvu': 0.03, 'l0': 10.728, 'splice_acc': 0.103, 'selectivity': 0.339, 'split': 0.187, 'ablation_r': 0.323, 'lesion_r': 0.042, 'lesion_rank': 0.333}
+k=8 conn      s0 {'fvu': 0.062, 'l0': 8.0, 'splice_acc': 0.171, 'selectivity': 0.204, 'split': 0.067, 'ablation_r': 0.353, 'lesion_r': -0.04, 'lesion_rank': 0.306}
+k=8 rewired   s0 {'fvu': 0.071, 'l0': 8.0, 'splice_acc': 0.134, 'selectivity': 0.238, 'split': 0.129, 'ablation_r': 0.295, 'lesion_r': 0.015, 'lesion_rank': 0.312}
+k=8 randmask  s0 {'fvu': 0.071, 'l0': 8.0, 'splice_acc': 0.143, 'selectivity': 0.237, 'split': 0.121, 'ablation_r': 0.317, 'lesion_r': -0.017, 'lesion_rank': 0.153}
+k=8 topk      s1 {'fvu': 0.016, 'l0': 8.0, 'splice_acc': 0.35, 'selectivity': 0.33, 'split': 0.181, 'ablation_r': 0.44, 'lesion_r': 0.082, 'lesion_rank': 0.267}
+k=8 l1        s1 {'fvu': 0.03, 'l0': 10.959, 'splice_acc': 0.103, 'selectivity': 0.347, 'split': 0.197, 'ablation_r': 0.374, 'lesion_r': 0.103, 'lesion_rank': 0.33}
+k=8 conn      s1 {'fvu': 0.06, 'l0': 8.0, 'splice_acc': 0.175, 'selectivity': 0.159, 'split': 0.034, 'ablation_r': 0.371, 'lesion_r': 0.018, 'lesion_rank': 0.229}
+k=8 rewired   s1 {'fvu': 0.064, 'l0': 8.0, 'splice_acc': 0.153, 'selectivity': 0.164, 'split': 0.054, 'ablation_r': 0.271, 'lesion_r': 0.044, 'lesion_rank': 0.301}
+k=8 randmask  s1 {'fvu': 0.066, 'l0': 8.0, 'splice_acc': 0.108, 'selectivity': 0.228, 'split': 0.112, 'ablation_r': 0.397, 'lesion_r': 0.066, 'lesion_rank': 0.361}
+k=8 topk      s2 {'fvu': 0.017, 'l0': 8.0, 'splice_acc': 0.312, 'selectivity': 0.326, 'split': 0.186, 'ablation_r': 0.378, 'lesion_r': -0.028, 'lesion_rank': 0.349}
+k=8 l1        s2 {'fvu': 0.031, 'l0': 10.905, 'splice_acc': 0.103, 'selectivity': 0.35, 'split': 0.197, 'ablation_r': 0.281, 'lesion_r': 0.047, 'lesion_rank': 0.291}
+k=8 conn      s2 {'fvu': 0.055, 'l0': 8.0, 'splice_acc': 0.144, 'selectivity': 0.196, 'split': 0.06, 'ablation_r': 0.376, 'lesion_r': 0.075, 'lesion_rank': 0.355}
+k=8 rewired   s2 {'fvu': 0.068, 'l0': 8.0, 'splice_acc': 0.177, 'selectivity': 0.213, 'split': 0.088, 'ablation_r': 0.267, 'lesion_r': 0.082, 'lesion_rank': 0.271}
+k=8 randmask  s2 {'fvu': 0.068, 'l0': 8.0, 'splice_acc': 0.167, 'selectivity': 0.235, 'split': 0.111, 'ablation_r': 0.387, 'lesion_r': 0.055, 'lesion_rank': 0.342}

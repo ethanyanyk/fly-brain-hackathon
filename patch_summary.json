@@ -1,0 +1,50 @@
+{
+ "n_neurons": 204,
+ "n_edges": 742,
+ "n_inter_column_edges": 133,
+ "n_synapses": 14924,
+ "neurons_per_column": [
+  34,
+  33,
+  32,
+  35,
+  37,
+  33
+ ],
+ "R1_6_per_column": [
+  3,
+  2,
+  1,
+  4,
+  6,
+  2
+ ],
+ "column_xy": [
+  [
+   -0.01,
+   -0.08
+  ],
+  [
+   0.45,
+   0.55
+  ],
+  [
+   -0.77,
+   -0.47
+  ],
+  [
+   0.95,
+   -0.47
+  ],
+  [
+   -0.21,
+   -1.06
+  ],
+  [
+   -0.98,
+   0.76
+  ]
+ ],
+ "spacing_um": 10.51,
+ "centre_column_matches_single_column": false
+}

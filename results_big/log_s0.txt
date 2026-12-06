@@ -1,0 +1,9 @@
+params 47142 connections 20349
+seed 0 epoch 1 loss 0.234 test 0.9245 (38s)
+seed 0 epoch 2 loss 0.150 test 0.9522 (78s)
+seed 0 epoch 3 loss 0.079 test 0.9655 (117s)
+seed 0 epoch 4 loss 0.150 test 0.9622 (158s)
+seed 0 epoch 5 loss 0.012 test 0.9726 (198s)
+seed 0 epoch 6 loss 0.030 test 0.9754 (240s)
+seed 0 epoch 7 loss 0.081 test 0.9785 (285s)
+seed 0 epoch 8 loss 0.117 test 0.9788 (330s)

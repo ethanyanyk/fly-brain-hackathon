@@ -1,0 +1,18 @@
+subject 0: acc 0.9788, 3830 neurons
+350 perturbations in 52s; median mean-damage 0.0000
+neurons {'fvu': 0.0, 'l0': 3815.0, 'splice_final': 0.965, 'splice_all': 0.965, 'selectivity': 0.084, 'split': 0.0, 'ablation_r': 0.017, 'lesion_r': -0.033, 'lesion_rank': 0.524} {'type': -0.145, 'scotoma': 0.014, 'neuron': 0.002, 'edge': -0.028}
+  l1 lambda 0.03: L0 2166.2
+  l1 lambda 0.1: L0 910.9
+  l1 lambda 0.3: L0 277.3
+  l1 lambda 1.0: L0 65.9
+  l1 lambda 3.0: L0 15.8
+topk s0 (136s) {'fvu': 0.082, 'l0': 32.0, 'splice_final': 0.955, 'splice_all': 0.799, 'selectivity': 0.219, 'split': 0.142, 'ablation_r': 0.366, 'lesion_r': -0.046, 'lesion_rank': 0.515} {'type': -0.236, 'scotoma': 0.025, 'neuron': 0.028, 'edge': -0.063}
+l1 s0 (144s) {'fvu': 0.243, 'l0': 14.565, 'splice_final': 0.915, 'splice_all': 0.097, 'selectivity': 0.392, 'split': 0.31, 'ablation_r': 0.389, 'lesion_r': 0.011, 'lesion_rank': 0.51} {'type': -0.038, 'scotoma': 0.029, 'neuron': 0.039, 'edge': -0.012}
+conn s0 (441s) {'fvu': 0.738, 'l0': 32.0, 'splice_final': 0.577, 'splice_all': 0.229, 'selectivity': 0.168, 'split': 0.136, 'ablation_r': 0.166, 'lesion_r': -0.037, 'lesion_rank': 0.528} {'type': -0.133, 'scotoma': 0.094, 'neuron': -0.045, 'edge': -0.004}
+rewired s0 (435s) {'fvu': 0.875, 'l0': 32.0, 'splice_final': 0.292, 'splice_all': 0.09, 'selectivity': 0.319, 'split': 0.304, 'ablation_r': 0.144, 'lesion_r': -0.03, 'lesion_rank': 0.528} {'type': -0.169, 'scotoma': 0.037, 'neuron': -0.009, 'edge': 0.019}
+randmask s0 (258s) {'fvu': 0.877, 'l0': 32.0, 'splice_final': 0.258, 'splice_all': 0.09, 'selectivity': 0.312, 'split': 0.316, 'ablation_r': 0.045, 'lesion_r': -0.059, 'lesion_rank': 0.529} {'type': -0.164, 'scotoma': 0.176, 'neuron': -0.061, 'edge': -0.095}
+topk s1 (269s) {'fvu': 0.081, 'l0': 32.0, 'splice_final': 0.949, 'splice_all': 0.831, 'selectivity': 0.223, 'split': 0.146, 'ablation_r': 0.296, 'lesion_r': -0.017, 'lesion_rank': 0.519} {'type': -0.184, 'scotoma': -0.023, 'neuron': 0.044, 'edge': 0.017}
+l1 s1 (356s) {'fvu': 0.237, 'l0': 14.892, 'splice_final': 0.919, 'splice_all': 0.094, 'selectivity': 0.405, 'split': 0.323, 'ablation_r': 0.441, 'lesion_r': 0.011, 'lesion_rank': 0.531} {'type': -0.106, 'scotoma': 0.051, 'neuron': 0.046, 'edge': 0.024}
+conn s1 (392s) {'fvu': 0.739, 'l0': 32.0, 'splice_final': 0.6, 'splice_all': 0.135, 'selectivity': 0.181, 'split': 0.127, 'ablation_r': 0.185, 'lesion_r': -0.011, 'lesion_rank': 0.524} {'type': -0.116, 'scotoma': 0.029, 'neuron': 0.017, 'edge': 0.008}
+rewired s1 (391s) {'fvu': 0.874, 'l0': 32.0, 'splice_final': 0.361, 'splice_all': 0.09, 'selectivity': 0.317, 'split': 0.324, 'ablation_r': 0.056, 'lesion_r': -0.027, 'lesion_rank': 0.532} {'type': -0.176, 'scotoma': 0.177, 'neuron': 0.023, 'edge': -0.113}
+randmask s1 (413s) {'fvu': 0.88, 'l0': 32.0, 'splice_final': 0.287, 'splice_all': 0.09, 'selectivity': 0.322, 'split': 0.316, 'ablation_r': 0.137, 'lesion_r': -0.075, 'lesion_rank': 0.528} {'type': -0.182, 'scotoma': 0.036, 'neuron': -0.05, 'edge': -0.092}

@@ -1,0 +1,9 @@
+{
+ "columns": 127,
+ "neurons": 3830,
+ "cell_types": 31,
+ "connections": 20349,
+ "inter_column": 8859,
+ "synapses": 333615,
+ "inhibitory_fraction": 0.22
+}

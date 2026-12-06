@@ -1,0 +1,13 @@
+{
+  "seed_mi1": 720575940626290172,
+  "n_neurons": 32,
+  "n_edges": 99,
+  "n_synapses": 1989,
+  "within_column_synapses_by_neuropil": {
+    "ME_R": 1974,
+    "LO_R": 121,
+    "LA_R": 88,
+    "LOP_R": 2
+  },
+  "n_recurrent_pairs": 15
+}
