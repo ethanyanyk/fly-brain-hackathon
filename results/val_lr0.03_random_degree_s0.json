@@ -1,0 +1,118 @@
+{
+ "model": "random_degree",
+ "seed": 0,
+ "lr": 0.03,
+ "epochs": 20,
+ "val": true,
+ "n_neurons": 32,
+ "n_recurrent_weights": 99,
+ "settle_steps": 3,
+ "n_inputs": 4,
+ "n_outputs": 17,
+ "unreachable_from_input": 1,
+ "params": 423,
+ "train_acc": 0.794290909090909,
+ "test_acc": 0.8152,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 2.0691385534113103,
+   "test_acc": 0.311
+  },
+  {
+   "epoch": 2,
+   "train_loss": 1.8168379167036577,
+   "test_acc": 0.3538
+  },
+  {
+   "epoch": 3,
+   "train_loss": 1.4906841312235053,
+   "test_acc": 0.5438
+  },
+  {
+   "epoch": 4,
+   "train_loss": 1.325408814239502,
+   "test_acc": 0.5964
+  },
+  {
+   "epoch": 5,
+   "train_loss": 1.3232811644033953,
+   "test_acc": 0.6058
+  },
+  {
+   "epoch": 6,
+   "train_loss": 1.2414533469286833,
+   "test_acc": 0.6392
+  },
+  {
+   "epoch": 7,
+   "train_loss": 1.007187186275829,
+   "test_acc": 0.7258
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.9227105025291443,
+   "test_acc": 0.7484
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.8851909355510365,
+   "test_acc": 0.6834
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.8381657745534723,
+   "test_acc": 0.741
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.8073923681345853,
+   "test_acc": 0.761
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.782016241498427,
+   "test_acc": 0.7634
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.7482987276337364,
+   "test_acc": 0.7802
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.7311602137132125,
+   "test_acc": 0.785
+  },
+  {
+   "epoch": 15,
+   "train_loss": 0.7155520472353155,
+   "test_acc": 0.7976
+  },
+  {
+   "epoch": 16,
+   "train_loss": 0.679216006565094,
+   "test_acc": 0.7944
+  },
+  {
+   "epoch": 17,
+   "train_loss": 0.6595811749761755,
+   "test_acc": 0.8034
+  },
+  {
+   "epoch": 18,
+   "train_loss": 0.6382054692615162,
+   "test_acc": 0.815
+  },
+  {
+   "epoch": 19,
+   "train_loss": 0.6285156242890791,
+   "test_acc": 0.8162
+  },
+  {
+   "epoch": 20,
+   "train_loss": 0.6213203257820823,
+   "test_acc": 0.8152
+  }
+ ]
+}
