@@ -1,4 +1,104 @@
-# One FlyWire optic-lobe column as a trainable RNN on MNIST
+# What a fly is meant to do
+
+A fruit fly is lowkey stupid. It can't analyze anything complex, but it's really good at being a fly.
+
+When it chases something, it's tiny and moving fast, so its view is blurry and constantly shaking. A simple hard-coded rule can chase a target too, but nobody designed that rule for a view this bad. The fly's wiring went through the toughest training there is: evolution.
+
+So we took that wiring, straight from the [FlyWire](https://flywire.ai) connectome, and used it for what a fly is meant to do: **track**. It crushes a scrambled copy of itself, and when the view breaks down it outlasts the hand-coded rule.
+
+**The one-line version:** we run the fly's real pursuit circuit as a controller. Every connection comes from the connectome. We fit one number, the output gain. The neuron dynamics are a simple guess.
+
+## The circuit
+
+Motion-detecting **LC10a** cells spot the target. Two relay types, **AOTU019** and **AOTU025**, pass it along. **DNa02** neurons on each side steer left or right.
+
+This is the courtship pursuit circuit from a female FAFB brain (the layout is shared by both sexes). The model is a rate network with one fitted output gain.
+
+## What the fly sees
+
+The controller never sees pixels. Each frame it gets one number: the angle of the target from straight ahead, plus delay, dropout, and noise. In the demo we:
+
+- crank the shake up to **30°** as a stress test, well past normal flight jitter
+- drop **60%** of frames, so the fly is flying blind most of the time
+- then shuffle the connections, keeping the same cell types and counts
+
+The animation in [`noise_sweep/dog_bad_camera.gif`](noise_sweep/dog_bad_camera.gif) shows how a shaky, lossy camera looks in practice.
+
+## Results
+
+Aiming error on the pursuit benchmark (degrees, lower is better):
+
+| Model | Aiming error |
+|---|---:|
+| Real fly wiring | **14.3°** |
+| Simple "turn toward the target" rule | 13.8° |
+| Scrambled wiring (same types and counts) | 53.5° |
+
+Real wiring beat shuffled wiring in **all 40 conditions** we tested.
+
+On a clean view, the simple rule does just as well. As frames drop out, the real wiring pulls ahead:
+
+| Frames lost | Fly wiring | Simple rule |
+|---|---:|---:|
+| 60% | 22.1° | 24.6° |
+| 80% | 30.4° | 33.9° |
+
+In our model, the fly's wiring is more resilient to dropped frames than a simple rule. We are not claiming it is better in general.
+
+Further sweeps in this repo, including camera noise, gap length, and a small trained network, are in:
+
+- [`noise_sweep/`](noise_sweep/) — noise, shake, and dropout ([chart](noise_sweep/noise_chart.png))
+- [`param_map/`](param_map/) — where the fly beats the simple rule ([map](param_map/param_map.png))
+- [`beat_test/`](beat_test/) — a regular-beat camera versus a trained recurrent net
+
+## How to run
+
+**Pursuit experiments** need the organizers' kit, [Neuraffica/flybrain](https://github.com/Neuraffica/flybrain) (tested at commit `7430231`). Copy the experiment scripts into that repo, then:
+
+```bash
+# noise sweep (~20 min on 2 cores)
+uv run python noise_sweep/noise_sweep.py
+uv run --with matplotlib python noise_sweep/plot.py noise_sweep/noise_results.csv noise_sweep/noise_chart.png
+
+# parameter maps (~10 min each)
+uv run python param_map/param_map.py A
+uv run python param_map/param_map.py B
+
+# regular-beat camera test (~5 min)
+uv run python beat_test/beat_test.py
+```
+
+Each folder's README has the full setup, commands, and caveats.
+
+**Optic-lobe column experiments** (MNIST, moving edges, SAEs) are documented in the section below.
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+./get_data.sh          # ~0.9 GB of public FlyWire + MNIST files into data/
+.venv/bin/python -I build_column.py
+.venv/bin/python train.py --model column --lr 0.03 --seed 0
+.venv/bin/python analyze.py
+```
+
+## Limitations
+
+- The neuron dynamics are a simple rate-model guess, with one fitted gain.
+- These pursuit results are from simulation, using the kit's assumed camera and motor settings. Nothing here has run on the real robot.
+- The 30° shake is a stress test, not a measurement of how much a real fly's head wobbles.
+- The connectome we used is a female (FAFB) brain. The circuit layout is the same in the male, but our male-brain model did not reproduce the dropped-frame resilience, likely because it is missing courtship state.
+- A simple rule matches the fly on clean input. Memory-augmented rules and networks trained on a bad camera can tie or beat it in some conditions (see [`param_map/`](param_map/) and [`beat_test/`](beat_test/)).
+
+**Next:** compare against more trained networks, add real neuron dynamics and the male courtship state, and run on hardware.
+
+## Team
+
+[Alex Zhang](https://github.com/alex-zhekai-zhang), [Ethan](https://github.com/ethanyanyk), [Amy (Yuhan) Wu](https://github.com/ywu321-neuro), and [Raymond Mak](https://github.com/raymondymmak). Built for the Neuraffica Fly Brain hackathon, 5 December 2026.
+
+---
+
+# Additional experiments: one optic-lobe column as a trainable RNN
+
+The work below asks a different question: can an optic-lobe *column*, trained as an RNN, classify MNIST or detect moving edges? That wiring was not evolved for digit recognition, and random sparse nets often win there. The pursuit results above are the ones we are pitching.
 
 ## Data
 Codex (codex.flywire.ai) puts every download behind a Google sign-in, so the same FlyWire v783
